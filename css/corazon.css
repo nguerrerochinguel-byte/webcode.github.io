@@ -1,0 +1,324 @@
+          body{
+
+            min-height: 100vh;
+            display: flex;
+            justify-content: center; 
+            align-items: center;    
+            background-color: #0b1522;
+            /* ancho típico de un celular */
+            
+            
+        }
+        .container{
+            width: 500px;
+            height: 500px;
+            /* para ancho y alto */
+            /*border: 3px solid blue;*/
+            right: -20px;
+            bottom: -150px;
+            position: relative;
+
+        }
+         p{
+            color: red;
+            box-shadow: -10px 15px 100px #f20044;
+            animation: latiendo 1.6s linear infinite;
+        }
+
+        @keyframes latiendo {
+            0%{transform: scale(1.4);}
+            80%{transform: scale(2);}
+            
+        }
+        .amor{
+            position:absolute;
+            right: 235px;
+            bottom: 105px;
+            color: red;
+            font-size: 30px;
+        }
+        .amore{
+            
+            right: 235px;
+            bottom: 105px;
+            color: rgb(25, 0, 255);
+            font-size: 30px;
+        }
+        
+        
+        .primera{
+            position:absolute ;
+            right: 255px;
+            bottom: 0px;
+
+        }
+       
+        .tercero{
+            position:absolute ;
+            right: 215px;
+            bottom: 25px;
+        }
+        .cuarto{
+            position:absolute ;
+            right: 205px;
+            bottom: 35px;
+        }
+        .quinta{
+            position:absolute ;
+            right: 190px;
+            bottom: 45px;
+        }
+        .sexta{
+            position:absolute ;
+            right: 175px;
+            bottom: 60px;
+        }
+        .septima{
+            position:absolute ;
+            right: 160px;
+            bottom: 75px;
+        }
+        .optava{
+            position:absolute ;
+            right: 145px;
+            bottom: 90px;
+        }.novena{
+            position:absolute ;
+            right: 140px;
+            bottom: 105px;
+        }
+        .decima{
+            position:absolute ;
+            right: 125px;
+            bottom: 115px;
+        }
+        .decimal1{
+            position:absolute ;
+            right: 110px;
+            bottom: 135px;
+        }
+        .decimal2{
+            position:absolute ;
+            right: 100px;
+            bottom: 150px;
+        }.decimal3{
+            position:absolute ;
+            right: 100px;
+            bottom: 165px;
+        }
+
+        
+        .decimal5{
+            position:absolute ;
+            right: 100px;
+            bottom: 180px;
+        }
+        .decimal6{
+            position:absolute ;
+            right: 105px;
+            bottom: 195px;
+        }.decimal7{
+            position:absolute ;
+            right: 110px;
+            bottom: 210px;
+        }
+        .decimal8{
+            position:absolute ;
+            right: 120px;
+            bottom: 225px;
+        }
+
+        .decimal9{
+            position:absolute ;
+            right: 130px;
+            bottom: 240px;
+        }
+        .vegesima{
+            position: absolute;
+            right: 140px;
+            bottom: 255px;
+
+        }
+        .vegesima1{
+            position: absolute;
+            right: 169px;
+            bottom: 265px;
+
+        }
+        .vegesima2{
+            position: absolute;
+            right: 202px;
+            bottom: 259px;
+
+        }
+        .vegesima3{
+            position: absolute;
+            right: 220px;
+            bottom: 247px;
+
+        }
+        .vegesima4{
+            position: absolute;
+            right: 230px;
+            bottom: 232px;
+
+        }
+        .vegesima5{
+            position: absolute;
+            right: 240px;
+            bottom: 217px;
+
+        }
+        .vegesima6{
+            position: absolute;
+            right: 250px;
+            bottom: 203px;
+
+        }
+        .vegesima7{
+            position: absolute;
+            right: 255px;
+            bottom: 189px;
+
+        }
+        /*segunda parte del corazon */
+        .primera-{
+            position:absolute ;
+            right: 283px;
+            bottom: 14px;
+
+        }
+        .segundo-{
+            position:absolute ;
+            right: 293px;
+            bottom: 27px;
+        }
+        .tercero-{
+            position:absolute ;
+            right: 305px;
+            bottom: 40px;
+        }
+        .cuarto-{
+            position:absolute ;
+            right: 325px;
+            bottom: 55px;
+        }
+        .quinta-{
+            position:absolute ;
+            right: 345px;
+            bottom: 70px;
+        }
+        .sexta-{
+            position:absolute ;
+            right: 355px;
+            bottom: 85px;
+        }
+        .septima-{
+            position:absolute ;
+            right: 364px;
+            bottom: 100px;
+        }
+        .optava-{
+            position:absolute ;
+            right: 375px;
+            bottom: 115px;
+        }.novena-{
+            position:absolute ;
+            right: 388px;
+            bottom: 128px;
+        }
+        .decima-{
+            position:absolute ;
+            right: 235px;
+            bottom: 15px;
+        }
+        .decimal-1{
+            position:absolute ;
+            right: 407px;
+            bottom: 155px;
+        }
+        .decimal-2{
+            position:absolute ;
+            right: 420px;
+            bottom: 142px;
+        }
+        /*esta*/
+        .decimal-4{
+            position:absolute ;
+            right: 415px;
+            bottom: 167px;
+        }
+        .decimal-5{
+            position:absolute ;
+            right: 430px;
+            bottom: 185px;
+        }
+        .decimal-6{
+            position:absolute ;
+            right: 435px;
+            bottom: 200px;
+        }.decimal-7{
+            position:absolute ;
+            right: 415px;
+            bottom: 220px;
+        }
+        .decimal-8{
+            position:absolute ;
+            right: 415px;
+            bottom: 220px;
+        }
+
+        .decimal-9{
+            position:absolute ;
+            right: 405px;
+            bottom: 240px;
+        }
+        /*==========================vigesima=============================*/
+        .vegesima-{
+            position: absolute;
+            right: 403px;
+            bottom: 258px;
+
+        }
+        .vegesima-1{
+            position: absolute;
+            right: 373px;
+            bottom: 265px;
+
+        }
+        .vegesima-2{
+            position: absolute;
+            right: 340px;
+            bottom: 265px;
+
+        }
+        .vegesima-3{
+            position: absolute;
+            right: 320px;
+            bottom: 250px;
+
+        }
+        .vegesima-4{
+           position: absolute;
+            right: 310px;
+            bottom: 235px;
+
+        }
+        .vegesima-5{
+           position: absolute;
+            right: 300px;
+            bottom: 218px;
+
+        }
+        .vegesima-6{
+            position: absolute;
+            right: 290px;
+            bottom: 203px;
+
+        }
+        .vegesima-7{
+            position: absolute;
+            right: 285px;
+            bottom: 190px;
+
+        }

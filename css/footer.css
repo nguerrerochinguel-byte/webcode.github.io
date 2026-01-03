@@ -1,0 +1,39 @@
+.footer {
+    width: 100%; /* ocupa todo el ancho */
+    height: 80px; /* altura del footer */
+    background: linear-gradient(270deg, #ff4d6d, #ff8fa3, #ff4d6d);
+    background-size: 400% 400%;
+
+    color: white; /* color del texto */
+    display: flex;
+    align-items: center;       /* centra verticalmente */
+    justify-content: center;   /* centra horizontalmente */
+
+    position: fixed; /* se queda fijo en la parte inferior */
+    bottom: 0;       /* en la parte inferior */
+    left: 0;
+    z-index: 9999;   /* para que quede encima del contenido */
+
+    animation: fondoRomantico 8s ease infinite; /* mismo efecto de fondo */
+    box-shadow: 0 -4px 15px rgba(123, 131, 17, 0.6); /* sombra hacia arriba */
+}
+
+/* Texto del footer */
+.footer p {
+    font-family: 'Georgia', serif;
+    font-size: 20px;
+    letter-spacing: 1px;
+    animation: latido 5s infinite; /* mismo efecto de latido */
+}
+
+/* Animaciones reutilizadas */
+@keyframes fondoRomantico {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+@keyframes latido {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.08); }
+}

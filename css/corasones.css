@@ -1,0 +1,25 @@
+.lluvia-corazones {
+    position: fixed;      /* 🔑 CLAVE */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 9999;
+}
+
+.corazon {
+    position: absolute;
+    top: -30px;
+    animation: caer linear;
+}
+
+@keyframes caer {
+    to {
+        transform: translateY(100vh);
+    }
+}
+body {
+    overflow-x: hidden;
+}

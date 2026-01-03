@@ -1,0 +1,10 @@
+ .foto-corazon{
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 120px; /* el pie de página tendrá 150 píxeles de ancho */
+        height: 120px; 
+        border-radius: 12%;
+        box-shadow: 0 0 29px #e4376879;
+    }
